@@ -4,7 +4,7 @@ A small Windows screenshot tool that lets you capture individual UI elements in 
 
 ![Ehh screenshot](random/credits.png)
 
-**Credits:** Name and logo by `nikoklatova92` on Discord xd
+**Credits:** Name and logo by `nikoklatova92` on Discord
 
 ## Usage
 
